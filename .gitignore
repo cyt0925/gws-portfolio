@@ -1,0 +1,26 @@
+# Google OAuth credentials — NEVER upload these
+client_secret*.json
+~/.config/gws/client_secret.json
+~/.config/gws/tokens/
+
+# gws token cache
+tokens/
+*.token
+
+# macOS junk
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Whisper model cache (large files)
+*.pt
+
+# temp audio/transcript files
+/tmp/*.mp3
+/tmp/*.wav
+/tmp/*_transcript.txt
